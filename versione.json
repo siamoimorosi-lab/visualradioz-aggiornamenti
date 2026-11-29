@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "2dd60ad",
+  "commit": "4bb30b4",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-2dd60ad.tar.gz",
-  "sha256": "d09ac4f50e81c62d72c706d37def0644730da045dfb40212a71094f4830d9df7",
-  "date": "2026-11-29T22:05:55.923Z",
-  "note": "Promozione evento: artisti del programma in rotazione con la data, controllo remoto corretto"
+  "file": "VisualRadioZ-4bb30b4.tar.gz",
+  "sha256": "95a2b17c5d1726436a8ff63e4bcb9ecc1a39c474e65626a0b49961ec63b6ea7b",
+  "date": "2026-11-29T22:18:36.697Z",
+  "note": "Artisti dell'evento e più votata in grande, promozione evento, controllo remoto corretto"
 }
