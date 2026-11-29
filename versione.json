@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "197f794",
+  "commit": "b18f6f3",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-197f794.tar.gz",
-  "sha256": "481cb412fa95c9234ad847db145382730bf8a843315e454828d07ac16dff39e8",
-  "date": "2026-11-29T21:52:35.262Z",
-  "note": "Ritardo recuperato dopo i momenti lenti, televoto e visual da remoto, invito accanto al video"
+  "file": "VisualRadioZ-b18f6f3.tar.gz",
+  "sha256": "b34c31ce3746410a808bcf7e79a0eef4614de245eac6e2f2becdab2e9a58e02b",
+  "date": "2026-11-29T21:56:57.320Z",
+  "note": "Correzione urgente: controllo remoto e televoto di nuovo collegati al sito"
 }
