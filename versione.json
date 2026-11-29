@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "1d06d2d",
+  "commit": "197f794",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-1d06d2d.tar.gz",
-  "sha256": "22ee0a0e0e4b8121ab6bbf40684c5c60d42df68b24f1e258fcb07aea6a8121c7",
-  "date": "2026-11-29T21:47:16.065Z",
-  "note": "Televoto e visual da accendere o spegnere da remoto, invito accanto al video, pareggi spiegati"
+  "file": "VisualRadioZ-197f794.tar.gz",
+  "sha256": "481cb412fa95c9234ad847db145382730bf8a843315e454828d07ac16dff39e8",
+  "date": "2026-11-29T21:52:35.262Z",
+  "note": "Ritardo recuperato dopo i momenti lenti, televoto e visual da remoto, invito accanto al video"
 }
