@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "5f6772f",
+  "commit": "4e98988",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-5f6772f.tar.gz",
-  "sha256": "de3d1400b8d449e4cf2ccaf49e2073e25d3dab87af7609b23499a82f19c71293",
-  "date": "2026-11-29T21:32:35.813Z",
-  "note": "Televoto su /play, testa a testa, pareggi spiegati bene, visual sopra la musica"
+  "file": "VisualRadioZ-4e98988.tar.gz",
+  "sha256": "7bbbe34060111ed172d70e73a8020c2ddd6f8aa3cde8867451e2c2ec7eecf6d9",
+  "date": "2026-11-29T21:43:13.311Z",
+  "note": "Televoto: invito accanto al video, pareggi spiegati, testa a testa, indirizzo /play"
 }
