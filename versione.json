@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "59ae5ce",
+  "commit": "281f412",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-59ae5ce.tar.gz",
-  "sha256": "08f3477e3b036403499fdc69fd1efcf424022c2194fde0c3ea1768107217cd28",
-  "date": "2026-11-29T21:27:31.192Z",
-  "note": "Visual sopra la musica, scorta più sicura, televoto testa a testa e voti in tempo reale"
+  "file": "VisualRadioZ-281f412.tar.gz",
+  "sha256": "02655f8dd5f0e6d38aa618b718178ba3e874ff15acd2fad92ed48e1bbc85e7dd",
+  "date": "2026-11-29T21:29:10.756Z",
+  "note": "Televoto su radioticino.com/play, testa a testa con voti in tempo reale, visual sopra la musica"
 }
