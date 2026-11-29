@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "b819061",
+  "commit": "adfde50",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-b819061.tar.gz",
-  "sha256": "956ae8436468672b3db65eeff76b174d58401757b946059b2575d31b0f6d8d4e",
-  "date": "2026-11-28T11:47:45.790Z",
-  "note": "Visual sopra la musica: le canzoni continuano sotto, niente titoli né televoto durante i visual"
+  "file": "VisualRadioZ-adfde50.tar.gz",
+  "sha256": "6a69016bff897dd56da15e168896f0fb0b083222c84a37381f058776a7965dd5",
+  "date": "2026-11-29T03:17:35.796Z",
+  "note": "Visual sopra la musica e scorta più sicura con i visual"
 }
