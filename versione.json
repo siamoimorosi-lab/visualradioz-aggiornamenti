@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "adfde50",
+  "commit": "44fd6a0",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-adfde50.tar.gz",
-  "sha256": "6a69016bff897dd56da15e168896f0fb0b083222c84a37381f058776a7965dd5",
-  "date": "2026-11-29T03:17:35.796Z",
-  "note": "Visual sopra la musica e scorta più sicura con i visual"
+  "file": "VisualRadioZ-44fd6a0.tar.gz",
+  "sha256": "a0a91555ea54d194b04ace0c41e927e07ec60f2f8d4267d9a767b1419de08745",
+  "date": "2026-11-29T21:09:38.511Z",
+  "note": "Visual sopra la musica, scorta più sicura, orario giusto del vincitore del televoto"
 }
