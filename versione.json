@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "3362958",
+  "commit": "2dd60ad",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-3362958.tar.gz",
-  "sha256": "41fe68a0ea5a49d0e525c7594d8d32fc93ca0bf76e0350e5e1b0aba64f798c1f",
-  "date": "2026-11-29T21:58:27.660Z",
-  "note": "Controllo remoto di nuovo collegato, pannello più comodo da salvare"
+  "file": "VisualRadioZ-2dd60ad.tar.gz",
+  "sha256": "d09ac4f50e81c62d72c706d37def0644730da045dfb40212a71094f4830d9df7",
+  "date": "2026-11-29T22:05:55.923Z",
+  "note": "Promozione evento: artisti del programma in rotazione con la data, controllo remoto corretto"
 }
