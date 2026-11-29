@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "a3cbccf",
+  "commit": "4585500",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-a3cbccf.tar.gz",
-  "sha256": "f7e4c76dc38ced75a27c06786183e85c4e661aaea3ac4654d15f802f7c88bef5",
-  "date": "2026-11-29T22:37:18.657Z",
-  "note": "Promozione evento con scelta delle canzoni, artisti e più votata in grande"
+  "file": "VisualRadioZ-4585500.tar.gz",
+  "sha256": "ee982187c49a6532498f6e0a6bf5fe5a39b998de7cb85adde0720b51afbd60a3",
+  "date": "2026-11-29T22:44:29.859Z",
+  "note": "Impostazioni a schede, promozione evento con scelta delle canzoni"
 }
