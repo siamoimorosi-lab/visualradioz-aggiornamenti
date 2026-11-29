@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "4bb30b4",
+  "commit": "a3cbccf",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-4bb30b4.tar.gz",
-  "sha256": "95a2b17c5d1726436a8ff63e4bcb9ecc1a39c474e65626a0b49961ec63b6ea7b",
-  "date": "2026-11-29T22:18:36.697Z",
-  "note": "Artisti dell'evento e più votata in grande, promozione evento, controllo remoto corretto"
+  "file": "VisualRadioZ-a3cbccf.tar.gz",
+  "sha256": "f7e4c76dc38ced75a27c06786183e85c4e661aaea3ac4654d15f802f7c88bef5",
+  "date": "2026-11-29T22:37:18.657Z",
+  "note": "Promozione evento con scelta delle canzoni, artisti e più votata in grande"
 }
