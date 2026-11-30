@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "4585500",
+  "commit": "deaab1d",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-4585500.tar.gz",
-  "sha256": "ee982187c49a6532498f6e0a6bf5fe5a39b998de7cb85adde0720b51afbd60a3",
-  "date": "2026-11-29T22:44:29.859Z",
-  "note": "Impostazioni a schede, promozione evento con scelta delle canzoni"
+  "file": "VisualRadioZ-deaab1d.tar.gz",
+  "sha256": "7276106267ea8c306197b66b87946048ebc68a57c627d11d43ba256542e8b72c",
+  "date": "2026-11-30T22:31:49.139Z",
+  "note": "Vincitore del televoto subito dopo il brano in corso, impostazioni a schede"
 }
