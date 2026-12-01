@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "c3ea80e",
+  "commit": "428ed8d",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-c3ea80e.tar.gz",
-  "sha256": "e311344a286748205b8a283cf09f486f3217d0c54af2d75384fbf9f654705aab",
-  "date": "2026-12-01T15:23:14.387Z",
-  "note": "Orologi con trascinamento, vincitore del televoto subito dopo"
+  "file": "VisualRadioZ-428ed8d.tar.gz",
+  "sha256": "fc54e643829fd7cad091c0b1631e648487ef166642a164757d89c0174a0134e6",
+  "date": "2026-12-01T19:18:16.898Z",
+  "note": "Tagli senza fotogrammi rovinati, messaggi del televoto più chiari"
 }
