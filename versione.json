@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "428ed8d",
+  "commit": "bae3467",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-428ed8d.tar.gz",
-  "sha256": "fc54e643829fd7cad091c0b1631e648487ef166642a164757d89c0174a0134e6",
-  "date": "2026-12-01T19:18:16.898Z",
-  "note": "Tagli senza fotogrammi rovinati, messaggi del televoto più chiari"
+  "file": "VisualRadioZ-bae3467.tar.gz",
+  "sha256": "3a387594f3859fb4e11656cce55fef6a1fc441c634ac4f251b63ae3198b23b9a",
+  "date": "2026-12-02T08:47:27.418Z",
+  "note": "Copia locale dei brani di rete prima della messa in onda"
 }
