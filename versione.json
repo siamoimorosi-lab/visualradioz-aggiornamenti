@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "bae3467",
+  "commit": "f48c250",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-bae3467.tar.gz",
-  "sha256": "3a387594f3859fb4e11656cce55fef6a1fc441c634ac4f251b63ae3198b23b9a",
-  "date": "2026-12-02T08:47:27.418Z",
-  "note": "Copia locale dei brani di rete prima della messa in onda"
+  "file": "VisualRadioZ-f48c250.tar.gz",
+  "sha256": "7ea7d6014914fc41a987543869b3d5065ab45a7672ea49e3e5cef9c763f8b4cd",
+  "date": "2026-12-03T11:03:50.998Z",
+  "note": "Brani a ripetizione ogni N minuti"
 }
