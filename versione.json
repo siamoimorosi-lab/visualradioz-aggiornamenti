@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "7c74d06",
+  "commit": "d47de46",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-7c74d06.tar.gz",
-  "sha256": "6384fb8dd3d5b1d30d43206f43d37d73eeb4d04fca4d3abddf932dd605dd1a26",
-  "date": "2026-12-04T13:46:35.049Z",
-  "note": "Niente più brano ripetuto due volte di fila dopo la promozione evento"
+  "file": "VisualRadioZ-d47de46.tar.gz",
+  "sha256": "c17243f45630b06694658254cb315a914a1f9e618e1b5cef443841d284a49b45",
+  "date": "2026-12-04T17:15:57.524Z",
+  "note": "Niente brani ripetuti a pochi minuti di distanza"
 }
