@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "046ffe0",
+  "commit": "782b51a",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-046ffe0.tar.gz",
-  "sha256": "3560878120f132de33d5cc0ca89f259f49f7dd208fd52cc647598870c9298841",
-  "date": "2026-12-10T20:08:07.176Z",
-  "note": "Coperture che tolgono solo il videoclip"
+  "file": "VisualRadioZ-782b51a.tar.gz",
+  "sha256": "25499f9136f1ce3fa91af0fbde6c5a79965eee9f1ca73d556c9472741838a2b4",
+  "date": "2026-12-10T21:12:22.699Z",
+  "note": "Coperture: video lunghi tagliati a 60 minuti"
 }
