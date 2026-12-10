@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "953a2bb",
+  "commit": "046ffe0",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-953a2bb.tar.gz",
-  "sha256": "366036ae7d1bf74f87aeacbf72706c57d794b2177382fae210a7981ed157d326",
-  "date": "2026-12-10T19:57:19.453Z",
-  "note": "Coperture: video al posto dei videoclip dalle 11 alle 14 (e mer, sab, dom fino alle 16:30)"
+  "file": "VisualRadioZ-046ffe0.tar.gz",
+  "sha256": "3560878120f132de33d5cc0ca89f259f49f7dd208fd52cc647598870c9298841",
+  "date": "2026-12-10T20:08:07.176Z",
+  "note": "Coperture che tolgono solo il videoclip"
 }
