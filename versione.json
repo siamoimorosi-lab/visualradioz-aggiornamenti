@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "ab62a43",
+  "commit": "953a2bb",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-ab62a43.tar.gz",
-  "sha256": "6c8affaa2ef76b6dbde0d54579077bdb8b8928e8ca5b399a6d72e5651dbd93c1",
-  "date": "2026-12-09T11:00:19.617Z",
-  "note": "Nuova api.php nel pacchetto del sito, encoder riavviato prima delle 26 ore"
+  "file": "VisualRadioZ-953a2bb.tar.gz",
+  "sha256": "366036ae7d1bf74f87aeacbf72706c57d794b2177382fae210a7981ed157d326",
+  "date": "2026-12-10T19:57:19.453Z",
+  "note": "Coperture: video al posto dei videoclip dalle 11 alle 14 (e mer, sab, dom fino alle 16:30)"
 }
