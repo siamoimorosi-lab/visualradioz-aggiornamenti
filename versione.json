@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "782b51a",
+  "commit": "caa72ec",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-782b51a.tar.gz",
-  "sha256": "25499f9136f1ce3fa91af0fbde6c5a79965eee9f1ca73d556c9472741838a2b4",
-  "date": "2026-12-10T21:12:22.699Z",
-  "note": "Coperture: video lunghi tagliati a 60 minuti"
+  "file": "VisualRadioZ-caa72ec.tar.gz",
+  "sha256": "dba174b43f95ebb76347b877a73c9328ba6fb850bcb755a6dffdef6937ff8113",
+  "date": "2026-12-14T20:33:05.611Z",
+  "note": "Canzoni senza video con le coperture al posto del videoclip"
 }
