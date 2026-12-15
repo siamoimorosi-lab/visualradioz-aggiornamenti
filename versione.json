@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "caa72ec",
+  "commit": "8f7990b",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-caa72ec.tar.gz",
-  "sha256": "dba174b43f95ebb76347b877a73c9328ba6fb850bcb755a6dffdef6937ff8113",
-  "date": "2026-12-14T20:33:05.611Z",
-  "note": "Canzoni senza video con le coperture al posto del videoclip"
+  "file": "VisualRadioZ-8f7990b.tar.gz",
+  "sha256": "ea6d73bfb372e75fa72e4e5bde8ddd92a5e21446e07f4ed5f487302318151fa4",
+  "date": "2026-12-15T07:06:49.504Z",
+  "note": "Copertura per cartella e copertura di riserva per i file audio"
 }
