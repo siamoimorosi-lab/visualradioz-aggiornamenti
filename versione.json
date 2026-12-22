@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "8f7990b",
+  "commit": "5e1c67a",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-8f7990b.tar.gz",
-  "sha256": "ea6d73bfb372e75fa72e4e5bde8ddd92a5e21446e07f4ed5f487302318151fa4",
-  "date": "2026-12-15T07:06:49.504Z",
-  "note": "Copertura per cartella e copertura di riserva per i file audio"
+  "file": "VisualRadioZ-5e1c67a.tar.gz",
+  "sha256": "58ec85bfd60ca318eac8a58ff2fd86eec7816b43fbefe49a4502b5a778e9ad38",
+  "date": "2026-12-22T09:52:08.426Z",
+  "note": "Guadagno fisso in uscita per abbassare il volume del canale"
 }
