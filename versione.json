@@ -1,9 +1,9 @@
 {
   "version": "0.2.0",
-  "commit": "5e1c67a",
+  "commit": "9ce73e9",
   "base": "7817ad408f896698",
-  "file": "VisualRadioZ-5e1c67a.tar.gz",
-  "sha256": "58ec85bfd60ca318eac8a58ff2fd86eec7816b43fbefe49a4502b5a778e9ad38",
-  "date": "2026-12-22T09:52:08.426Z",
-  "note": "Guadagno fisso in uscita per abbassare il volume del canale"
+  "file": "VisualRadioZ-9ce73e9.tar.gz",
+  "sha256": "a211a7716b66faf7352673929adb51bb8d98d40977ac935c3926d9dcba5515dd",
+  "date": "2026-12-26T21:18:25.894Z",
+  "note": "Visual con dissolvenze e transizioni"
 }
